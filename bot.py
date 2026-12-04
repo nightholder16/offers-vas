@@ -35,7 +35,7 @@ from aiogram.types import (
 # ============================================================
 
 # ВСТАВЬ СЮДА СВОЙ НОВЫЙ ТОКЕН ОТ BOTFATHER!
-BOT_TOKEN = "9135071325:AAE3v_mRhkWU9dQV-bM7S4gpEghcnI6v1Uc"
+BOT_TOKEN = "8891249239:AAFuqek9SMfz3ZI4scPinkngTCeo4_vUCNg"
 
 OFFER_DURATION_HOURS = 6
 PARALLEL = True
